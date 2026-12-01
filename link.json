@@ -1,6 +1,14 @@
 {
   "enabled": true,
   "redirects": {
+    "1": {
+      "domain": "98win-khuyenmai.com",
+      "keyword": "98WIN"
+    },
+    "4": {
+      "domain": "story-journal.sa.com",
+      "keyword": "s666 com"
+    },
     "180": {
       "domain": "member.monkey1688.com",
       "keyword": "C168"
@@ -273,7 +281,7 @@
       "keyword": "f168"
     },
     "229-2": {
-      "domain": "m.betmoney211.com",
+      "domain": "m.tumbet704.com",
       "keyword": "QQ79"
     },
     "184-2": {
@@ -717,14 +725,6 @@
     "220-3": {
       "domain": "m.gameofbet160.com",
       "keyword": "SUNWIN"
-    },
-    "1": {
-      "domain": "98win-khuyenmai.com",
-      "keyword": "98WIN"
-    },
-    "4": {
-      "domain": "story-journal.sa.com",
-      "keyword": "s666 com"
     }
   }
 }
