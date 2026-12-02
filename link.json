@@ -615,7 +615,10 @@
       "domain": "tickets.3000grad.app",
       "keyword": "LUCK8"
     },
-    "115-2": "m.fafaslotj.com",
+    "115-2": {
+      "domain": "m.fafaslotj.com",
+      "keyword": "m.sunbet668.com"
+    },
     "213-2": {
       "domain": "luck8.luckywin7.cc",
       "keyword": "luck8"
